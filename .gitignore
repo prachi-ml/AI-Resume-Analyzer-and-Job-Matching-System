@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and test/build output
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local data and uploaded documents
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.docx
+!samples/**/*.pdf
+!samples/**/*.docx
+!tests/fixtures/*.pdf
+!tests/fixtures/*.docx
+
+# Logs and downloaded model caches
+*.log
+.cache/
